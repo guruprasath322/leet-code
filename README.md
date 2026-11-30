@@ -31,6 +31,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 |  |
 | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/guruprasath-s-b/leet-code/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0560-subarray-sum-equals-k](https://github.com/guruprasath-s-b/leet-code/tree/master/0560-subarray-sum-equals-k) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/guruprasath-s-b/leet-code/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1267-count-servers-that-communicate](https://github.com/guruprasath-s-b/leet-code/tree/master/1267-count-servers-that-communicate) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/guruprasath-s-b/leet-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -49,6 +50,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 ## Hash Table
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/guruprasath-s-b/leet-code/tree/master/0560-subarray-sum-equals-k) |
 | [1189-maximum-number-of-balloons](https://github.com/guruprasath-s-b/leet-code/tree/master/1189-maximum-number-of-balloons) |
 | [2747-count-zero-request-servers](https://github.com/guruprasath-s-b/leet-code/tree/master/2747-count-zero-request-servers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/guruprasath-s-b/leet-code/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -121,4 +123,8 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 | ------- |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/guruprasath-s-b/leet-code/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/guruprasath-s-b/leet-code/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/guruprasath-s-b/leet-code/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
