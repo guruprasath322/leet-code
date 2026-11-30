@@ -1,4 +1,4 @@
-# 🧩 LeetCode Practice Logs
+# 🧩 LeetCode Practice 
 
 Repository to track my daily LeetCode practice, solutions, and progress!
 
