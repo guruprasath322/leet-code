@@ -30,6 +30,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 ## Array
 |  |
 | ------- |
+| [0283-move-zeroes](https://github.com/guruprasath-s-b/leet-code/tree/master/0283-move-zeroes) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/guruprasath-s-b/leet-code/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/guruprasath-s-b/leet-code/tree/master/0560-subarray-sum-equals-k) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/guruprasath-s-b/leet-code/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
@@ -73,6 +74,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 ## Two Pointers
 |  |
 | ------- |
+| [0283-move-zeroes](https://github.com/guruprasath-s-b/leet-code/tree/master/0283-move-zeroes) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/guruprasath-s-b/leet-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Binary Search
 |  |
