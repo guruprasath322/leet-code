@@ -30,6 +30,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/guruprasath-s-b/leet-code/tree/master/0015-3sum) |
 | [0152-maximum-product-subarray](https://github.com/guruprasath-s-b/leet-code/tree/master/0152-maximum-product-subarray) |
 | [0283-move-zeroes](https://github.com/guruprasath-s-b/leet-code/tree/master/0283-move-zeroes) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/guruprasath-s-b/leet-code/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -77,6 +78,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/guruprasath-s-b/leet-code/tree/master/0015-3sum) |
 | [0283-move-zeroes](https://github.com/guruprasath-s-b/leet-code/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/guruprasath-s-b/leet-code/tree/master/0345-reverse-vowels-of-a-string) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/guruprasath-s-b/leet-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -87,6 +89,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/guruprasath-s-b/leet-code/tree/master/0015-3sum) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/guruprasath-s-b/leet-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2747-count-zero-request-servers](https://github.com/guruprasath-s-b/leet-code/tree/master/2747-count-zero-request-servers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/guruprasath-s-b/leet-code/tree/master/3947-maximum-number-of-items-from-sale-ii) |
