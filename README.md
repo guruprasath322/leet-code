@@ -30,6 +30,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 ## Array
 |  |
 | ------- |
+| [0152-maximum-product-subarray](https://github.com/guruprasath-s-b/leet-code/tree/master/0152-maximum-product-subarray) |
 | [0283-move-zeroes](https://github.com/guruprasath-s-b/leet-code/tree/master/0283-move-zeroes) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/guruprasath-s-b/leet-code/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/guruprasath-s-b/leet-code/tree/master/0560-subarray-sum-equals-k) |
@@ -59,6 +60,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 ## Dynamic Programming
 |  |
 | ------- |
+| [0152-maximum-product-subarray](https://github.com/guruprasath-s-b/leet-code/tree/master/0152-maximum-product-subarray) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/guruprasath-s-b/leet-code/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3693-climbing-stairs-ii](https://github.com/guruprasath-s-b/leet-code/tree/master/3693-climbing-stairs-ii) |
 ## Sliding Window
