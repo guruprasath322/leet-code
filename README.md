@@ -151,9 +151,11 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/guruprasath-s-b/leet-code/tree/master/0021-merge-two-sorted-lists) |
+| [0025-reverse-nodes-in-k-group](https://github.com/guruprasath-s-b/leet-code/tree/master/0025-reverse-nodes-in-k-group) |
 | [0050-powx-n](https://github.com/guruprasath-s-b/leet-code/tree/master/0050-powx-n) |
 ## Linked List
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/guruprasath-s-b/leet-code/tree/master/0021-merge-two-sorted-lists) |
+| [0025-reverse-nodes-in-k-group](https://github.com/guruprasath-s-b/leet-code/tree/master/0025-reverse-nodes-in-k-group) |
 <!---LeetCode Topics End-->
