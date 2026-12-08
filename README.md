@@ -41,6 +41,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/guruprasath-s-b/leet-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/guruprasath-s-b/leet-code/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/guruprasath-s-b/leet-code/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/guruprasath-s-b/leet-code/tree/master/2256-minimum-average-difference) |
 | [2747-count-zero-request-servers](https://github.com/guruprasath-s-b/leet-code/tree/master/2747-count-zero-request-servers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/guruprasath-s-b/leet-code/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3693-climbing-stairs-ii](https://github.com/guruprasath-s-b/leet-code/tree/master/3693-climbing-stairs-ii) |
@@ -149,6 +150,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/guruprasath-s-b/leet-code/tree/master/0560-subarray-sum-equals-k) |
+| [2256-minimum-average-difference](https://github.com/guruprasath-s-b/leet-code/tree/master/2256-minimum-average-difference) |
 ## Queue
 |  |
 | ------- |
