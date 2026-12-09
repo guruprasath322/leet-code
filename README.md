@@ -39,6 +39,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/guruprasath-s-b/leet-code/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1267-count-servers-that-communicate](https://github.com/guruprasath-s-b/leet-code/tree/master/1267-count-servers-that-communicate) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/guruprasath-s-b/leet-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/guruprasath-s-b/leet-code/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/guruprasath-s-b/leet-code/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/guruprasath-s-b/leet-code/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/guruprasath-s-b/leet-code/tree/master/2256-minimum-average-difference) |
@@ -100,6 +101,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 | [0015-3sum](https://github.com/guruprasath-s-b/leet-code/tree/master/0015-3sum) |
 | [0217-contains-duplicate](https://github.com/guruprasath-s-b/leet-code/tree/master/0217-contains-duplicate) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/guruprasath-s-b/leet-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/guruprasath-s-b/leet-code/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [2747-count-zero-request-servers](https://github.com/guruprasath-s-b/leet-code/tree/master/2747-count-zero-request-servers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/guruprasath-s-b/leet-code/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## String
