@@ -58,6 +58,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 ## Hash Table
 |  |
 | ------- |
+| [0205-isomorphic-strings](https://github.com/guruprasath-s-b/leet-code/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/guruprasath-s-b/leet-code/tree/master/0217-contains-duplicate) |
 | [0387-first-unique-character-in-a-string](https://github.com/guruprasath-s-b/leet-code/tree/master/0387-first-unique-character-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/guruprasath-s-b/leet-code/tree/master/0560-subarray-sum-equals-k) |
@@ -108,6 +109,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 |  |
 | ------- |
 | [0165-compare-version-numbers](https://github.com/guruprasath-s-b/leet-code/tree/master/0165-compare-version-numbers) |
+| [0205-isomorphic-strings](https://github.com/guruprasath-s-b/leet-code/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/guruprasath-s-b/leet-code/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/guruprasath-s-b/leet-code/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/guruprasath-s-b/leet-code/tree/master/0387-first-unique-character-in-a-string) |
