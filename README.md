@@ -31,6 +31,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 |  |
 | ------- |
 | [0015-3sum](https://github.com/guruprasath-s-b/leet-code/tree/master/0015-3sum) |
+| [0135-candy](https://github.com/guruprasath-s-b/leet-code/tree/master/0135-candy) |
 | [0152-maximum-product-subarray](https://github.com/guruprasath-s-b/leet-code/tree/master/0152-maximum-product-subarray) |
 | [0217-contains-duplicate](https://github.com/guruprasath-s-b/leet-code/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/guruprasath-s-b/leet-code/tree/master/0283-move-zeroes) |
@@ -153,6 +154,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 ## Greedy
 |  |
 | ------- |
+| [0135-candy](https://github.com/guruprasath-s-b/leet-code/tree/master/0135-candy) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/guruprasath-s-b/leet-code/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/guruprasath-s-b/leet-code/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Prefix Sum
