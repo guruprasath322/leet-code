@@ -31,6 +31,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 |  |
 | ------- |
 | [0015-3sum](https://github.com/guruprasath-s-b/leet-code/tree/master/0015-3sum) |
+| [0074-search-a-2d-matrix](https://github.com/guruprasath322/leet-code/tree/master/0074-search-a-2d-matrix) |
 | [0135-candy](https://github.com/guruprasath-s-b/leet-code/tree/master/0135-candy) |
 | [0152-maximum-product-subarray](https://github.com/guruprasath-s-b/leet-code/tree/master/0152-maximum-product-subarray) |
 | [0217-contains-duplicate](https://github.com/guruprasath-s-b/leet-code/tree/master/0217-contains-duplicate) |
@@ -98,6 +99,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 ## Binary Search
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/guruprasath322/leet-code/tree/master/0074-search-a-2d-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/guruprasath-s-b/leet-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Sorting
 |  |
@@ -139,6 +141,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 ## Matrix
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/guruprasath322/leet-code/tree/master/0074-search-a-2d-matrix) |
 | [1267-count-servers-that-communicate](https://github.com/guruprasath-s-b/leet-code/tree/master/1267-count-servers-that-communicate) |
 ## Counting
 |  |
