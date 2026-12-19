@@ -32,6 +32,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 | ------- |
 | [0015-3sum](https://github.com/guruprasath-s-b/leet-code/tree/master/0015-3sum) |
 | [0074-search-a-2d-matrix](https://github.com/guruprasath322/leet-code/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/guruprasath322/leet-code/tree/master/0075-sort-colors) |
 | [0135-candy](https://github.com/guruprasath-s-b/leet-code/tree/master/0135-candy) |
 | [0152-maximum-product-subarray](https://github.com/guruprasath-s-b/leet-code/tree/master/0152-maximum-product-subarray) |
 | [0217-contains-duplicate](https://github.com/guruprasath-s-b/leet-code/tree/master/0217-contains-duplicate) |
@@ -89,6 +90,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 |  |
 | ------- |
 | [0015-3sum](https://github.com/guruprasath-s-b/leet-code/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/guruprasath322/leet-code/tree/master/0075-sort-colors) |
 | [0165-compare-version-numbers](https://github.com/guruprasath-s-b/leet-code/tree/master/0165-compare-version-numbers) |
 | [0283-move-zeroes](https://github.com/guruprasath-s-b/leet-code/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/guruprasath-s-b/leet-code/tree/master/0344-reverse-string) |
@@ -105,6 +107,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 |  |
 | ------- |
 | [0015-3sum](https://github.com/guruprasath-s-b/leet-code/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/guruprasath322/leet-code/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/guruprasath-s-b/leet-code/tree/master/0217-contains-duplicate) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/guruprasath-s-b/leet-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/guruprasath-s-b/leet-code/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
@@ -207,4 +210,12 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/guruprasath-s-b/leet-code/tree/master/0100-same-tree) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/guruprasath322/leet-code/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/guruprasath322/leet-code/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
