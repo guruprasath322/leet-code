@@ -42,6 +42,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/guruprasath-s-b/leet-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/guruprasath-s-b/leet-code/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/guruprasath-s-b/leet-code/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/guruprasath322/leet-code/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/guruprasath-s-b/leet-code/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/guruprasath-s-b/leet-code/tree/master/2256-minimum-average-difference) |
 | [2747-count-zero-request-servers](https://github.com/guruprasath-s-b/leet-code/tree/master/2747-count-zero-request-servers) |
@@ -92,6 +93,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 | [0344-reverse-string](https://github.com/guruprasath-s-b/leet-code/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/guruprasath-s-b/leet-code/tree/master/0345-reverse-vowels-of-a-string) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/guruprasath-s-b/leet-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/guruprasath322/leet-code/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/guruprasath-s-b/leet-code/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
@@ -116,6 +118,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 | [0387-first-unique-character-in-a-string](https://github.com/guruprasath-s-b/leet-code/tree/master/0387-first-unique-character-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/guruprasath-s-b/leet-code/tree/master/1189-maximum-number-of-balloons) |
 | [1844-replace-all-digits-with-characters](https://github.com/guruprasath-s-b/leet-code/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/guruprasath322/leet-code/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2409-count-days-spent-together](https://github.com/guruprasath-s-b/leet-code/tree/master/2409-count-days-spent-together) |
 | [3884-first-matching-character-from-both-ends](https://github.com/guruprasath-s-b/leet-code/tree/master/3884-first-matching-character-from-both-ends) |
 ## Depth-First Search
