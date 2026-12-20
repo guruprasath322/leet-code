@@ -31,6 +31,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 |  |
 | ------- |
 | [0015-3sum](https://github.com/guruprasath-s-b/leet-code/tree/master/0015-3sum) |
+| [0046-permutations](https://github.com/guruprasath322/leet-code/tree/master/0046-permutations) |
 | [0074-search-a-2d-matrix](https://github.com/guruprasath322/leet-code/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/guruprasath322/leet-code/tree/master/0075-sort-colors) |
 | [0135-candy](https://github.com/guruprasath-s-b/leet-code/tree/master/0135-candy) |
@@ -218,4 +219,8 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/guruprasath322/leet-code/tree/master/0075-sort-colors) |
+## Backtracking
+|  |
+| ------- |
+| [0046-permutations](https://github.com/guruprasath322/leet-code/tree/master/0046-permutations) |
 <!---LeetCode Topics End-->
