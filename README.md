@@ -74,6 +74,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 ## Dynamic Programming
 |  |
 | ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/guruprasath322/leet-code/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/guruprasath-s-b/leet-code/tree/master/0152-maximum-product-subarray) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/guruprasath-s-b/leet-code/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3693-climbing-stairs-ii](https://github.com/guruprasath-s-b/leet-code/tree/master/3693-climbing-stairs-ii) |
@@ -134,6 +135,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/guruprasath-s-b/leet-code/tree/master/0100-same-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/guruprasath322/leet-code/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0207-course-schedule](https://github.com/guruprasath322/leet-code/tree/master/0207-course-schedule) |
 | [1267-count-servers-that-communicate](https://github.com/guruprasath-s-b/leet-code/tree/master/1267-count-servers-that-communicate) |
 | [2097-valid-arrangement-of-pairs](https://github.com/guruprasath-s-b/leet-code/tree/master/2097-valid-arrangement-of-pairs) |
@@ -213,10 +215,12 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/guruprasath-s-b/leet-code/tree/master/0100-same-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/guruprasath322/leet-code/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Binary Tree
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/guruprasath-s-b/leet-code/tree/master/0100-same-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/guruprasath322/leet-code/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Quicksort
 |  |
 | ------- |
@@ -237,4 +241,8 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/guruprasath322/leet-code/tree/master/0207-course-schedule) |
+## DP on Trees
+|  |
+| ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/guruprasath322/leet-code/tree/master/0124-binary-tree-maximum-path-sum) |
 <!---LeetCode Topics End-->
