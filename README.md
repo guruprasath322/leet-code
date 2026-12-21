@@ -63,6 +63,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 ## Hash Table
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/guruprasath322/leet-code/tree/master/0076-minimum-window-substring) |
 | [0205-isomorphic-strings](https://github.com/guruprasath-s-b/leet-code/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/guruprasath-s-b/leet-code/tree/master/0217-contains-duplicate) |
 | [0387-first-unique-character-in-a-string](https://github.com/guruprasath-s-b/leet-code/tree/master/0387-first-unique-character-in-a-string) |
@@ -79,6 +80,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 ## Sliding Window
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/guruprasath322/leet-code/tree/master/0076-minimum-window-substring) |
 | [2747-count-zero-request-servers](https://github.com/guruprasath-s-b/leet-code/tree/master/2747-count-zero-request-servers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/guruprasath-s-b/leet-code/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Heap (Priority Queue)
@@ -117,6 +119,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 ## String
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/guruprasath322/leet-code/tree/master/0076-minimum-window-substring) |
 | [0165-compare-version-numbers](https://github.com/guruprasath-s-b/leet-code/tree/master/0165-compare-version-numbers) |
 | [0205-isomorphic-strings](https://github.com/guruprasath-s-b/leet-code/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/guruprasath-s-b/leet-code/tree/master/0344-reverse-string) |
