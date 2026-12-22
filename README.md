@@ -78,6 +78,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/guruprasath322/leet-code/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/guruprasath-s-b/leet-code/tree/master/0152-maximum-product-subarray) |
+| [0392-is-subsequence](https://github.com/guruprasath322/leet-code/tree/master/0392-is-subsequence) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/guruprasath-s-b/leet-code/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3693-climbing-stairs-ii](https://github.com/guruprasath-s-b/leet-code/tree/master/3693-climbing-stairs-ii) |
 ## Sliding Window
@@ -102,6 +103,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 | [0283-move-zeroes](https://github.com/guruprasath-s-b/leet-code/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/guruprasath-s-b/leet-code/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/guruprasath-s-b/leet-code/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/guruprasath322/leet-code/tree/master/0392-is-subsequence) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/guruprasath-s-b/leet-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/guruprasath322/leet-code/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/guruprasath-s-b/leet-code/tree/master/3884-first-matching-character-from-both-ends) |
@@ -129,6 +131,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 | [0344-reverse-string](https://github.com/guruprasath-s-b/leet-code/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/guruprasath-s-b/leet-code/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/guruprasath-s-b/leet-code/tree/master/0387-first-unique-character-in-a-string) |
+| [0392-is-subsequence](https://github.com/guruprasath322/leet-code/tree/master/0392-is-subsequence) |
 | [1189-maximum-number-of-balloons](https://github.com/guruprasath-s-b/leet-code/tree/master/1189-maximum-number-of-balloons) |
 | [1844-replace-all-digits-with-characters](https://github.com/guruprasath-s-b/leet-code/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/guruprasath322/leet-code/tree/master/1961-check-if-string-is-a-prefix-of-array) |
