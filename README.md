@@ -69,6 +69,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 | [0217-contains-duplicate](https://github.com/guruprasath-s-b/leet-code/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/guruprasath322/leet-code/tree/master/0219-contains-duplicate-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/guruprasath-s-b/leet-code/tree/master/0387-first-unique-character-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/guruprasath322/leet-code/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/guruprasath-s-b/leet-code/tree/master/0560-subarray-sum-equals-k) |
 | [1189-maximum-number-of-balloons](https://github.com/guruprasath-s-b/leet-code/tree/master/1189-maximum-number-of-balloons) |
 | [2747-count-zero-request-servers](https://github.com/guruprasath-s-b/leet-code/tree/master/2747-count-zero-request-servers) |
@@ -91,6 +92,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/guruprasath322/leet-code/tree/master/0451-sort-characters-by-frequency) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/guruprasath-s-b/leet-code/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/guruprasath-s-b/leet-code/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/guruprasath-s-b/leet-code/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -118,6 +120,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 | [0015-3sum](https://github.com/guruprasath-s-b/leet-code/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/guruprasath322/leet-code/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/guruprasath-s-b/leet-code/tree/master/0217-contains-duplicate) |
+| [0451-sort-characters-by-frequency](https://github.com/guruprasath322/leet-code/tree/master/0451-sort-characters-by-frequency) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/guruprasath-s-b/leet-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/guruprasath-s-b/leet-code/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [2747-count-zero-request-servers](https://github.com/guruprasath-s-b/leet-code/tree/master/2747-count-zero-request-servers) |
@@ -132,6 +135,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 | [0345-reverse-vowels-of-a-string](https://github.com/guruprasath-s-b/leet-code/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/guruprasath-s-b/leet-code/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/guruprasath322/leet-code/tree/master/0392-is-subsequence) |
+| [0451-sort-characters-by-frequency](https://github.com/guruprasath322/leet-code/tree/master/0451-sort-characters-by-frequency) |
 | [1189-maximum-number-of-balloons](https://github.com/guruprasath-s-b/leet-code/tree/master/1189-maximum-number-of-balloons) |
 | [1844-replace-all-digits-with-characters](https://github.com/guruprasath-s-b/leet-code/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/guruprasath322/leet-code/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -164,6 +168,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/guruprasath-s-b/leet-code/tree/master/0387-first-unique-character-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/guruprasath322/leet-code/tree/master/0451-sort-characters-by-frequency) |
 | [1189-maximum-number-of-balloons](https://github.com/guruprasath-s-b/leet-code/tree/master/1189-maximum-number-of-balloons) |
 | [1267-count-servers-that-communicate](https://github.com/guruprasath-s-b/leet-code/tree/master/1267-count-servers-that-communicate) |
 ## Simulation
@@ -251,4 +256,8 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/guruprasath322/leet-code/tree/master/0124-binary-tree-maximum-path-sum) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/guruprasath322/leet-code/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
