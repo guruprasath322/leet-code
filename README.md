@@ -205,6 +205,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/guruprasath-s-b/leet-code/tree/master/0021-merge-two-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/guruprasath-s-b/leet-code/tree/master/0025-reverse-nodes-in-k-group) |
+| [0092-reverse-linked-list-ii](https://github.com/guruprasath322/leet-code/tree/master/0092-reverse-linked-list-ii) |
 ## Graph Theory
 |  |
 | ------- |
