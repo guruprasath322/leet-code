@@ -261,4 +261,8 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/guruprasath322/leet-code/tree/master/0451-sort-characters-by-frequency) |
+## Database
+|  |
+| ------- |
+| [0177-nth-highest-salary](https://github.com/guruprasath322/leet-code/tree/master/0177-nth-highest-salary) |
 <!---LeetCode Topics End-->
