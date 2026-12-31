@@ -145,6 +145,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/guruprasath-s-b/leet-code/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/guruprasath322/leet-code/tree/master/0101-symmetric-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/guruprasath322/leet-code/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0207-course-schedule](https://github.com/guruprasath322/leet-code/tree/master/0207-course-schedule) |
 | [1267-count-servers-that-communicate](https://github.com/guruprasath-s-b/leet-code/tree/master/1267-count-servers-that-communicate) |
@@ -153,6 +154,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/guruprasath-s-b/leet-code/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/guruprasath322/leet-code/tree/master/0101-symmetric-tree) |
 | [0207-course-schedule](https://github.com/guruprasath322/leet-code/tree/master/0207-course-schedule) |
 | [1267-count-servers-that-communicate](https://github.com/guruprasath-s-b/leet-code/tree/master/1267-count-servers-that-communicate) |
 ## Union-Find
@@ -227,11 +229,13 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/guruprasath-s-b/leet-code/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/guruprasath322/leet-code/tree/master/0101-symmetric-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/guruprasath322/leet-code/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Binary Tree
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/guruprasath-s-b/leet-code/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/guruprasath322/leet-code/tree/master/0101-symmetric-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/guruprasath322/leet-code/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Quicksort
 |  |
