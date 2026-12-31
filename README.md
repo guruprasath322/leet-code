@@ -212,6 +212,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/guruprasath322/leet-code/tree/master/0207-course-schedule) |
+| [1791-find-center-of-star-graph](https://github.com/guruprasath322/leet-code/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/guruprasath-s-b/leet-code/tree/master/2097-valid-arrangement-of-pairs) |
 ## Eulerian Circuit
 |  |
