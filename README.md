@@ -113,6 +113,7 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/guruprasath322/leet-code/tree/master/0074-search-a-2d-matrix) |
+| [0278-first-bad-version](https://github.com/guruprasath322/leet-code/tree/master/0278-first-bad-version) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/guruprasath-s-b/leet-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Sorting
 |  |
@@ -275,4 +276,8 @@ Repository to track my daily LeetCode practice, solutions, and progress!
 | ------- |
 | [0176-second-highest-salary](https://github.com/guruprasath322/leet-code/tree/master/0176-second-highest-salary) |
 | [0177-nth-highest-salary](https://github.com/guruprasath322/leet-code/tree/master/0177-nth-highest-salary) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/guruprasath322/leet-code/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
